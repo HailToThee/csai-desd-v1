@@ -1,0 +1,4 @@
+ctranslate2>=4.5
+sentencepiece>=0.2
+pysbd>=0.3.4
+huggingface_hub>=0.24

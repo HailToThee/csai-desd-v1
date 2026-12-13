@@ -1,0 +1,4287 @@
+{
+  "version": "1.0",
+  "date": "2026-12-13",
+  "term_count": 600,
+  "terms": [
+    {
+      "en": "artificial intelligence",
+      "zh": "人工智能",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "machine learning",
+      "zh": "机器学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "deep learning",
+      "zh": "深度学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "supervised learning",
+      "zh": "监督学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "unsupervised learning",
+      "zh": "无监督学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "semi-supervised learning",
+      "zh": "半监督学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "self-supervised learning",
+      "zh": "自监督学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "reinforcement learning",
+      "zh": "强化学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "imitation learning",
+      "zh": "模仿学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "meta-learning",
+      "zh": "元学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "transfer learning",
+      "zh": "迁移学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "continual learning",
+      "zh": "持续学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "federated learning",
+      "zh": "联邦学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "active learning",
+      "zh": "主动学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "neural network",
+      "zh": "神经网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "artificial neural network",
+      "zh": "人工神经网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "convolutional neural network",
+      "zh": "卷积神经网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "recurrent neural network",
+      "zh": "循环神经网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "transformer",
+      "zh": "Transformer",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "attention mechanism",
+      "zh": "注意力机制",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "self-attention",
+      "zh": "自注意力",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "multi-head attention",
+      "zh": "多头注意力",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "feed-forward network",
+      "zh": "前馈网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "residual connection",
+      "zh": "残差连接",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "skip connection",
+      "zh": "跳跃连接",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "activation function",
+      "zh": "激活函数",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ReLU",
+      "zh": "ReLU",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "sigmoid",
+      "zh": "Sigmoid",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "softmax",
+      "zh": "Softmax",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "logits",
+      "zh": "逻辑值",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hidden layer",
+      "zh": "隐藏层",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "output layer",
+      "zh": "输出层",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "embedding",
+      "zh": "嵌入",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "representation learning",
+      "zh": "表示学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "feature extraction",
+      "zh": "特征提取",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "feature engineering",
+      "zh": "特征工程",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "classification",
+      "zh": "分类",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "regression",
+      "zh": "回归",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "clustering",
+      "zh": "聚类",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dimensionality reduction",
+      "zh": "降维",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "gradient descent",
+      "zh": "梯度下降",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "stochastic gradient descent",
+      "zh": "随机梯度下降",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "backpropagation",
+      "zh": "反向传播",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "loss function",
+      "zh": "损失函数",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "objective function",
+      "zh": "目标函数",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "regularization",
+      "zh": "正则化",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dropout",
+      "zh": "随机失活",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "batch normalization",
+      "zh": "批归一化",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "layer normalization",
+      "zh": "层归一化",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "overfitting",
+      "zh": "过拟合",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "underfitting",
+      "zh": "欠拟合",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "generalization",
+      "zh": "泛化",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hyperparameter",
+      "zh": "超参数",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "learning rate",
+      "zh": "学习率",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "weight decay",
+      "zh": "权重衰减",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "gradient clipping",
+      "zh": "梯度裁剪",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "warmup",
+      "zh": "预热",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "early stopping",
+      "zh": "早停",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "epoch",
+      "zh": "轮次",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "batch size",
+      "zh": "批大小",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "mini-batch",
+      "zh": "小批量",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "training set",
+      "zh": "训练集",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "validation set",
+      "zh": "验证集",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "test set",
+      "zh": "测试集",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cross-validation",
+      "zh": "交叉验证",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data augmentation",
+      "zh": "数据增强",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pre-training",
+      "zh": "预训练",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fine-tuning",
+      "zh": "微调",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "prompt engineering",
+      "zh": "提示工程",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "zero-shot learning",
+      "zh": "零样本学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "few-shot learning",
+      "zh": "少样本学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "in-context learning",
+      "zh": "上下文学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "chain-of-thought",
+      "zh": "思维链",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "large language model",
+      "zh": "大语言模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "foundation model",
+      "zh": "基础模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "diffusion model",
+      "zh": "扩散模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "generative adversarial network",
+      "zh": "生成对抗网络",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "variational autoencoder",
+      "zh": "变分自编码器",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "autoencoder",
+      "zh": "自编码器",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "latent space",
+      "zh": "潜空间",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "encoder",
+      "zh": "编码器",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "decoder",
+      "zh": "解码器",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sequence-to-sequence",
+      "zh": "序列到序列",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "language model",
+      "zh": "语言模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "masked language modeling",
+      "zh": "掩码语言建模",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "causal language modeling",
+      "zh": "因果语言建模",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tokenization",
+      "zh": "分词",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "token",
+      "zh": "词元",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vocabulary",
+      "zh": "词表",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "beam search",
+      "zh": "束搜索",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "greedy decoding",
+      "zh": "贪心解码",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sampling",
+      "zh": "采样",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "temperature",
+      "zh": "温度",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "top-k sampling",
+      "zh": "前 k 采样",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "nucleus sampling",
+      "zh": "核采样",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "perplexity",
+      "zh": "困惑度",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "BLEU",
+      "zh": "BLEU",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "ROUGE",
+      "zh": "ROUGE",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "F1 score",
+      "zh": "F1 分数",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "precision",
+      "zh": "精确率",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "recall",
+      "zh": "召回率",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "accuracy",
+      "zh": "准确率",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "confusion matrix",
+      "zh": "混淆矩阵",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ROC curve",
+      "zh": "ROC 曲线",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "AUC",
+      "zh": "AUC",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "mean squared error",
+      "zh": "均方误差",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cross-entropy",
+      "zh": "交叉熵",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "KL divergence",
+      "zh": "KL 散度",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "contrastive learning",
+      "zh": "对比学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "metric learning",
+      "zh": "度量学习",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "knowledge distillation",
+      "zh": "知识蒸馏",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "teacher model",
+      "zh": "教师模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "student model",
+      "zh": "学生模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "quantization",
+      "zh": "量化",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pruning",
+      "zh": "剪枝",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "compression",
+      "zh": "压缩",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "inference",
+      "zh": "推理",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "throughput",
+      "zh": "吞吐量",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "latency",
+      "zh": "延迟",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "benchmark",
+      "zh": "基准",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ablation study",
+      "zh": "消融实验",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "scaling law",
+      "zh": "缩放定律",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "emergent ability",
+      "zh": "涌现能力",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hallucination",
+      "zh": "幻觉",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "alignment",
+      "zh": "对齐",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "instruction tuning",
+      "zh": "指令微调",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "RLHF",
+      "zh": "人类反馈强化学习",
+      "category": "cs.AI",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "reward model",
+      "zh": "奖励模型",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "policy gradient",
+      "zh": "策略梯度",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Markov decision process",
+      "zh": "马尔可夫决策过程",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "exploration",
+      "zh": "探索",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "exploitation",
+      "zh": "利用",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "agent",
+      "zh": "智能体",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tool use",
+      "zh": "工具使用",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "multi-agent",
+      "zh": "多智能体",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "planning",
+      "zh": "规划",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "memory",
+      "zh": "记忆",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "retrieval-augmented generation",
+      "zh": "检索增强生成",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "reasoning",
+      "zh": "推理",
+      "category": "cs.AI",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "natural language processing",
+      "zh": "自然语言处理",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "computational linguistics",
+      "zh": "计算语言学",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "machine translation",
+      "zh": "机器翻译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "neural machine translation",
+      "zh": "神经机器翻译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "statistical machine translation",
+      "zh": "统计机器翻译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "language identification",
+      "zh": "语言识别",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "part-of-speech tagging",
+      "zh": "词性标注",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "named entity recognition",
+      "zh": "命名实体识别",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "relation extraction",
+      "zh": "关系抽取",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dependency parsing",
+      "zh": "依存句法分析",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "constituency parsing",
+      "zh": "成分句法分析",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "semantic role labeling",
+      "zh": "语义角色标注",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "coreference resolution",
+      "zh": "共指消解",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "text classification",
+      "zh": "文本分类",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sentiment analysis",
+      "zh": "情感分析",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "question answering",
+      "zh": "问答",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "reading comprehension",
+      "zh": "阅读理解",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "text summarization",
+      "zh": "文本摘要",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "abstractive summarization",
+      "zh": "生成式摘要",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "extractive summarization",
+      "zh": "抽取式摘要",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "information retrieval",
+      "zh": "信息检索",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "information extraction",
+      "zh": "信息抽取",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dialogue system",
+      "zh": "对话系统",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "language generation",
+      "zh": "语言生成",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "text generation",
+      "zh": "文本生成",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "decoding strategy",
+      "zh": "解码策略",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vocabulary pruning",
+      "zh": "词表裁剪",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "subword",
+      "zh": "子词",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "byte pair encoding",
+      "zh": "字节对编码",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "SentencePiece",
+      "zh": "SentencePiece",
+      "category": "cs.CL",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "word embedding",
+      "zh": "词嵌入",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "contextual embedding",
+      "zh": "上下文嵌入",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "positional encoding",
+      "zh": "位置编码",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "attention mask",
+      "zh": "注意力掩码",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "padding",
+      "zh": "填充",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "truncation",
+      "zh": "截断",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "prompt",
+      "zh": "提示",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "instruction",
+      "zh": "指令",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "factuality",
+      "zh": "事实性",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "faithfulness",
+      "zh": "忠实性",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fluency",
+      "zh": "流畅性",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "adequacy",
+      "zh": "充分性",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "translationese",
+      "zh": "翻译腔",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "code-switching",
+      "zh": "语码转换",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "low-resource language",
+      "zh": "低资源语言",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "multilingual model",
+      "zh": "多语言模型",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cross-lingual transfer",
+      "zh": "跨语言迁移",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "domain adaptation",
+      "zh": "领域适应",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "terminology",
+      "zh": "术语",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "glossary",
+      "zh": "术语表",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "named entity",
+      "zh": "命名实体",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "collocation",
+      "zh": "搭配",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "morphology",
+      "zh": "形态学",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "syntax",
+      "zh": "句法",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "semantics",
+      "zh": "语义",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pragmatics",
+      "zh": "语用学",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "discourse",
+      "zh": "语篇",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "coreference",
+      "zh": "共指",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "anaphora",
+      "zh": "回指",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ellipsis",
+      "zh": "省略",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "word sense disambiguation",
+      "zh": "词义消歧",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "semantic similarity",
+      "zh": "语义相似度",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "textual entailment",
+      "zh": "文本蕴含",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "natural language inference",
+      "zh": "自然语言推理",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tokenizer",
+      "zh": "分词器",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sentence boundary",
+      "zh": "句子边界",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "document-level translation",
+      "zh": "文档级翻译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sentence-level translation",
+      "zh": "句子级翻译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "back-translation",
+      "zh": "回译",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data selection",
+      "zh": "数据选择",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "quality estimation",
+      "zh": "质量估计",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "post-editing",
+      "zh": "译后编辑",
+      "category": "cs.CL",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "computer vision",
+      "zh": "计算机视觉",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image classification",
+      "zh": "图像分类",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "object detection",
+      "zh": "目标检测",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "semantic segmentation",
+      "zh": "语义分割",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "instance segmentation",
+      "zh": "实例分割",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "panoptic segmentation",
+      "zh": "全景分割",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pose estimation",
+      "zh": "姿态估计",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "optical flow",
+      "zh": "光流",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image generation",
+      "zh": "图像生成",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image synthesis",
+      "zh": "图像合成",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image restoration",
+      "zh": "图像复原",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image super-resolution",
+      "zh": "图像超分辨率",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "denoising",
+      "zh": "去噪",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "inpainting",
+      "zh": "图像修复",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "style transfer",
+      "zh": "风格迁移",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "feature map",
+      "zh": "特征图",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "receptive field",
+      "zh": "感受野",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "convolution",
+      "zh": "卷积",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pooling",
+      "zh": "池化",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "stride",
+      "zh": "步幅",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "kernel",
+      "zh": "核",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "anchor box",
+      "zh": "锚框",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "bounding box",
+      "zh": "边界框",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "non-maximum suppression",
+      "zh": "非极大值抑制",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "region proposal",
+      "zh": "区域提议",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "backbone",
+      "zh": "主干网络",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "neck",
+      "zh": "颈部网络",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "detection head",
+      "zh": "检测头",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vision transformer",
+      "zh": "视觉 Transformer",
+      "category": "cs.CV",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "contrastive language-image pre-training",
+      "zh": "对比语言图像预训练",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "zero-shot classification",
+      "zh": "零样本分类",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "open-vocabulary",
+      "zh": "开放词表",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "domain gap",
+      "zh": "域间差异",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "adversarial example",
+      "zh": "对抗样本",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "adversarial attack",
+      "zh": "对抗攻击",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "adversarial robustness",
+      "zh": "对抗鲁棒性",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data poisoning",
+      "zh": "数据投毒",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "representation collapse",
+      "zh": "表示坍缩",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "feature alignment",
+      "zh": "特征对齐",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "multi-modal",
+      "zh": "多模态",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vision-language model",
+      "zh": "视觉语言模型",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image captioning",
+      "zh": "图像描述",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "visual question answering",
+      "zh": "视觉问答",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "video understanding",
+      "zh": "视频理解",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "action recognition",
+      "zh": "动作识别",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tracking",
+      "zh": "跟踪",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "re-identification",
+      "zh": "重识别",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "point cloud",
+      "zh": "点云",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "depth estimation",
+      "zh": "深度估计",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "3D reconstruction",
+      "zh": "三维重建",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "NeRF",
+      "zh": "神经辐射场",
+      "category": "cs.CV",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "Gaussian splatting",
+      "zh": "高斯泼溅",
+      "category": "cs.CV",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "diffusion",
+      "zh": "扩散",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "denoising diffusion probabilistic model",
+      "zh": "去噪扩散概率模型",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "classifier-free guidance",
+      "zh": "无分类器引导",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "latent diffusion",
+      "zh": "潜空间扩散",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "text-to-image",
+      "zh": "文本到图像",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "text-to-video",
+      "zh": "文本到视频",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "image-text retrieval",
+      "zh": "图文检索",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "visual grounding",
+      "zh": "视觉定位",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "scene graph",
+      "zh": "场景图",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "object tracking",
+      "zh": "目标跟踪",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "keypoint",
+      "zh": "关键点",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "segmentation mask",
+      "zh": "分割掩码",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "confidence score",
+      "zh": "置信度分数",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "intersection over union",
+      "zh": "交并比",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "mean average precision",
+      "zh": "平均精度均值",
+      "category": "cs.CV",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "operating system",
+      "zh": "操作系统",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "user space",
+      "zh": "用户空间",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "system call",
+      "zh": "系统调用",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "virtual memory",
+      "zh": "虚拟内存",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "page table",
+      "zh": "页表",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "memory management",
+      "zh": "内存管理",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "buffer management",
+      "zh": "缓冲区管理",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "file system",
+      "zh": "文件系统",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "storage",
+      "zh": "存储",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "persistent memory",
+      "zh": "持久内存",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cache",
+      "zh": "缓存",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cache coherence",
+      "zh": "缓存一致性",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "concurrency",
+      "zh": "并发",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "parallelism",
+      "zh": "并行",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "thread",
+      "zh": "线程",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "process",
+      "zh": "进程",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "scheduling",
+      "zh": "调度",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "context switch",
+      "zh": "上下文切换",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "deadlock",
+      "zh": "死锁",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "lock",
+      "zh": "锁",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "transaction",
+      "zh": "事务",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "transactional memory",
+      "zh": "事务内存",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "database",
+      "zh": "数据库",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "relational database",
+      "zh": "关系数据库",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "query optimization",
+      "zh": "查询优化",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "query processing",
+      "zh": "查询处理",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "index",
+      "zh": "索引",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "B-tree",
+      "zh": "B 树",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "LSM-tree",
+      "zh": "LSM 树",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "key-value store",
+      "zh": "键值存储",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data lake",
+      "zh": "数据湖",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data warehouse",
+      "zh": "数据仓库",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "OLTP",
+      "zh": "联机事务处理",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "OLAP",
+      "zh": "联机分析处理",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "distributed system",
+      "zh": "分布式系统",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "consensus",
+      "zh": "共识",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "replication",
+      "zh": "复制",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "partitioning",
+      "zh": "分区",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sharding",
+      "zh": "分片",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fault tolerance",
+      "zh": "容错",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "availability",
+      "zh": "可用性",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "consistency",
+      "zh": "一致性",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "CAP theorem",
+      "zh": "CAP 定理",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "load balancing",
+      "zh": "负载均衡",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "microservice",
+      "zh": "微服务",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "container",
+      "zh": "容器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "virtual machine",
+      "zh": "虚拟机",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hypervisor",
+      "zh": "虚拟机监视器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cloud computing",
+      "zh": "云计算",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "serverless",
+      "zh": "无服务器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data center",
+      "zh": "数据中心",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "accelerator",
+      "zh": "加速器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "GPU",
+      "zh": "GPU",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "TPU",
+      "zh": "TPU",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "RDMA",
+      "zh": "远程直接内存访问",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "NVMe",
+      "zh": "NVMe",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "PCIe",
+      "zh": "PCIe",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "memory bandwidth",
+      "zh": "内存带宽",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "compiler",
+      "zh": "编译器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "instruction set architecture",
+      "zh": "指令集架构",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "register",
+      "zh": "寄存器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "branch prediction",
+      "zh": "分支预测",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "speculative execution",
+      "zh": "推测执行",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data parallelism",
+      "zh": "数据并行",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "model parallelism",
+      "zh": "模型并行",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pipeline parallelism",
+      "zh": "流水线并行",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "distributed training",
+      "zh": "分布式训练",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "mixed precision",
+      "zh": "混合精度",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "FP16",
+      "zh": "FP16",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "BF16",
+      "zh": "BF16",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "INT8",
+      "zh": "INT8",
+      "category": "cs.DC",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "checkpoint",
+      "zh": "检查点",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "learning rate schedule",
+      "zh": "学习率调度",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cosine annealing",
+      "zh": "余弦退火",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "all-reduce",
+      "zh": "全归约",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "parameter server",
+      "zh": "参数服务器",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "straggler",
+      "zh": "掉队者",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tail latency",
+      "zh": "尾延迟",
+      "category": "cs.DC",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "computer security",
+      "zh": "计算机安全",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cybersecurity",
+      "zh": "网络安全",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "confidentiality",
+      "zh": "机密性",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "integrity",
+      "zh": "完整性",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "authentication",
+      "zh": "认证",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "authorization",
+      "zh": "授权",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "access control",
+      "zh": "访问控制",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "capability",
+      "zh": "能力",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sandbox",
+      "zh": "沙箱",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "trusted execution environment",
+      "zh": "可信执行环境",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "enclave",
+      "zh": "飞地",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "side-channel attack",
+      "zh": "侧信道攻击",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "timing attack",
+      "zh": "时序攻击",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cache attack",
+      "zh": "缓存攻击",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "speculative execution attack",
+      "zh": "推测执行攻击",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Rowhammer",
+      "zh": "Rowhammer",
+      "category": "cs.CR",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "Spectre",
+      "zh": "Spectre",
+      "category": "cs.CR",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "Meltdown",
+      "zh": "Meltdown",
+      "category": "cs.CR",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "malware",
+      "zh": "恶意软件",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ransomware",
+      "zh": "勒索软件",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "phishing",
+      "zh": "钓鱼",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "intrusion detection",
+      "zh": "入侵检测",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vulnerability",
+      "zh": "漏洞",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "exploit",
+      "zh": "利用",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "patch",
+      "zh": "补丁",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fuzzing",
+      "zh": "模糊测试",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "symbolic execution",
+      "zh": "符号执行",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "static analysis",
+      "zh": "静态分析",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dynamic analysis",
+      "zh": "动态分析",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "formal verification",
+      "zh": "形式验证",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "differential privacy",
+      "zh": "差分隐私",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "homomorphic encryption",
+      "zh": "同态加密",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "secure multi-party computation",
+      "zh": "安全多方计算",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "zero-knowledge proof",
+      "zh": "零知识证明",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "blockchain",
+      "zh": "区块链",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "smart contract",
+      "zh": "智能合约",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cryptography",
+      "zh": "密码学",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "symmetric encryption",
+      "zh": "对称加密",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "public-key encryption",
+      "zh": "公钥加密",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hash function",
+      "zh": "哈希函数",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "digital signature",
+      "zh": "数字签名",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "key exchange",
+      "zh": "密钥交换",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "certificate",
+      "zh": "证书",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "trust anchor",
+      "zh": "信任锚",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "threat model",
+      "zh": "威胁模型",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "attack surface",
+      "zh": "攻击面",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "privilege escalation",
+      "zh": "权限提升",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "supply chain attack",
+      "zh": "供应链攻击",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "zero-day",
+      "zh": "零日漏洞",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "memory safety",
+      "zh": "内存安全",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "control-flow integrity",
+      "zh": "控制流完整性",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "return-oriented programming",
+      "zh": "返回导向编程",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "kernel module",
+      "zh": "内核模块",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "secure boot",
+      "zh": "安全启动",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "attestation",
+      "zh": "远程证明",
+      "category": "cs.CR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "software engineering",
+      "zh": "软件工程",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "software testing",
+      "zh": "软件测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "unit test",
+      "zh": "单元测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "integration test",
+      "zh": "集成测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "regression test",
+      "zh": "回归测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "test oracle",
+      "zh": "测试预言",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "mutation testing",
+      "zh": "变异测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "coverage",
+      "zh": "覆盖率",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "program analysis",
+      "zh": "程序分析",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "abstract syntax tree",
+      "zh": "抽象语法树",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "control flow graph",
+      "zh": "控制流图",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "data flow analysis",
+      "zh": "数据流分析",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "refactoring",
+      "zh": "重构",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "code review",
+      "zh": "代码审查",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "bug detection",
+      "zh": "缺陷检测",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fault localization",
+      "zh": "故障定位",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "program repair",
+      "zh": "程序修复",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "automated program repair",
+      "zh": "自动程序修复",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "specification",
+      "zh": "规约",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "requirement engineering",
+      "zh": "需求工程",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "software architecture",
+      "zh": "软件架构",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "design pattern",
+      "zh": "设计模式",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "API",
+      "zh": "API",
+      "category": "cs.SE",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "library",
+      "zh": "库",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "framework",
+      "zh": "框架",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dependency",
+      "zh": "依赖",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "build system",
+      "zh": "构建系统",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "continuous integration",
+      "zh": "持续集成",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "continuous deployment",
+      "zh": "持续部署",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "DevOps",
+      "zh": "DevOps",
+      "category": "cs.SE",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "version control",
+      "zh": "版本控制",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Git",
+      "zh": "Git",
+      "category": "cs.SE",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "repository",
+      "zh": "仓库",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "commit",
+      "zh": "提交",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pull request",
+      "zh": "拉取请求",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "issue tracking",
+      "zh": "问题跟踪",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "technical debt",
+      "zh": "技术债",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "code smell",
+      "zh": "代码异味",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vulnerability detection",
+      "zh": "漏洞检测",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "static analyzer",
+      "zh": "静态分析器",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "test case",
+      "zh": "测试用例",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "test suite",
+      "zh": "测试套件",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "flaky test",
+      "zh": "不稳定测试",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "code completion",
+      "zh": "代码补全",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "program synthesis",
+      "zh": "程序合成",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "formal specification",
+      "zh": "形式规约",
+      "category": "cs.SE",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "robotics",
+      "zh": "机器人学",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "robot",
+      "zh": "机器人",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "manipulation",
+      "zh": "操作",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "grasping",
+      "zh": "抓取",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "motion planning",
+      "zh": "运动规划",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "path planning",
+      "zh": "路径规划",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "trajectory optimization",
+      "zh": "轨迹优化",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "simultaneous localization and mapping",
+      "zh": "同步定位与建图",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "SLAM",
+      "zh": "SLAM",
+      "category": "cs.RO",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "localization",
+      "zh": "定位",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "mapping",
+      "zh": "建图",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "perception",
+      "zh": "感知",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sensor fusion",
+      "zh": "传感器融合",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "LiDAR",
+      "zh": "激光雷达",
+      "category": "cs.RO",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "RGB-D",
+      "zh": "RGB-D",
+      "category": "cs.RO",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "actuator",
+      "zh": "执行器",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "end effector",
+      "zh": "末端执行器",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "degrees of freedom",
+      "zh": "自由度",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "kinematics",
+      "zh": "运动学",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dynamics",
+      "zh": "动力学",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sim-to-real",
+      "zh": "仿真到现实",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "domain randomization",
+      "zh": "域随机化",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "teleoperation",
+      "zh": "遥操作",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "human-robot interaction",
+      "zh": "人机交互",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "autonomous driving",
+      "zh": "自动驾驶",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "drone",
+      "zh": "无人机",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "legged robot",
+      "zh": "足式机器人",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "soft robot",
+      "zh": "软体机器人",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "gripper",
+      "zh": "夹爪",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "workspace",
+      "zh": "工作空间",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "collision avoidance",
+      "zh": "避障",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "visual servoing",
+      "zh": "视觉伺服",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "state estimation",
+      "zh": "状态估计",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "inverse kinematics",
+      "zh": "逆运动学",
+      "category": "cs.RO",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "search engine",
+      "zh": "搜索引擎",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "query",
+      "zh": "查询",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "document",
+      "zh": "文档",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "relevance",
+      "zh": "相关性",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ranking",
+      "zh": "排序",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "learning to rank",
+      "zh": "学习排序",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "retrieval model",
+      "zh": "检索模型",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "inverted index",
+      "zh": "倒排索引",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "BM25",
+      "zh": "BM25",
+      "category": "cs.IR",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "dense retrieval",
+      "zh": "稠密检索",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "sparse retrieval",
+      "zh": "稀疏检索",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hybrid retrieval",
+      "zh": "混合检索",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "nearest neighbor search",
+      "zh": "最近邻搜索",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "approximate nearest neighbor",
+      "zh": "近似最近邻",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vector database",
+      "zh": "向量数据库",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "embedding index",
+      "zh": "嵌入索引",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "recall@k",
+      "zh": "召回率@k",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "normalized discounted cumulative gain",
+      "zh": "归一化折损累计增益",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "click-through rate",
+      "zh": "点击率",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "recommendation system",
+      "zh": "推荐系统",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "collaborative filtering",
+      "zh": "协同过滤",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "cold start",
+      "zh": "冷启动",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "user modeling",
+      "zh": "用户建模",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "query expansion",
+      "zh": "查询扩展",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "pseudo-relevance feedback",
+      "zh": "伪相关反馈",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "passage retrieval",
+      "zh": "段落检索",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "reranking",
+      "zh": "重排序",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "index compression",
+      "zh": "索引压缩",
+      "category": "cs.IR",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "algorithm",
+      "zh": "算法",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "complexity",
+      "zh": "复杂度",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "time complexity",
+      "zh": "时间复杂度",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "space complexity",
+      "zh": "空间复杂度",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "NP-hard",
+      "zh": "NP 难",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "approximation algorithm",
+      "zh": "近似算法",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "optimization",
+      "zh": "优化",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "convex optimization",
+      "zh": "凸优化",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "linear programming",
+      "zh": "线性规划",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "integer programming",
+      "zh": "整数规划",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "gradient",
+      "zh": "梯度",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Hessian",
+      "zh": "黑塞矩阵",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "matrix",
+      "zh": "矩阵",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "vector",
+      "zh": "向量",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tensor",
+      "zh": "张量",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "eigenvalue",
+      "zh": "特征值",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "singular value decomposition",
+      "zh": "奇异值分解",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "probability",
+      "zh": "概率",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "distribution",
+      "zh": "分布",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Gaussian distribution",
+      "zh": "高斯分布",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "expectation",
+      "zh": "期望",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "variance",
+      "zh": "方差",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "covariance",
+      "zh": "协方差",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "maximum likelihood estimation",
+      "zh": "最大似然估计",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "Bayesian inference",
+      "zh": "贝叶斯推断",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "Markov chain",
+      "zh": "马尔可夫链",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "Monte Carlo",
+      "zh": "蒙特卡洛",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "stochastic process",
+      "zh": "随机过程",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "graph",
+      "zh": "图",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "DAG",
+      "zh": "有向无环图",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "shortest path",
+      "zh": "最短路径",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "minimum spanning tree",
+      "zh": "最小生成树",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "flow network",
+      "zh": "流网络",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "matching",
+      "zh": "匹配",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "LP relaxation",
+      "zh": "线性规划松弛",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "dual problem",
+      "zh": "对偶问题",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "upper bound",
+      "zh": "上界",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "lower bound",
+      "zh": "下界",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "theorem",
+      "zh": "定理",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "lemma",
+      "zh": "引理",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "corollary",
+      "zh": "推论",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "proof",
+      "zh": "证明",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "proposition",
+      "zh": "命题",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "definition",
+      "zh": "定义",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "assumption",
+      "zh": "假设",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "hypothesis",
+      "zh": "假设",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "experiment",
+      "zh": "实验",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "evaluation",
+      "zh": "评估",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "baseline",
+      "zh": "基线",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "state-of-the-art",
+      "zh": "最先进",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "reproducibility",
+      "zh": "可复现性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "open source",
+      "zh": "开源",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "dataset",
+      "zh": "数据集",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "corpus",
+      "zh": "语料库",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "annotation",
+      "zh": "标注",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ground truth",
+      "zh": "真实标签",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "noise",
+      "zh": "噪声",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "outlier",
+      "zh": "异常值",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "bias",
+      "zh": "偏差",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "trade-off",
+      "zh": "权衡",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "scalability",
+      "zh": "可扩展性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "efficiency",
+      "zh": "效率",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "effectiveness",
+      "zh": "有效性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "robustness",
+      "zh": "鲁棒性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "interpretability",
+      "zh": "可解释性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "explainability",
+      "zh": "可解释性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "fairness",
+      "zh": "公平性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "privacy",
+      "zh": "隐私",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "security",
+      "zh": "安全",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ethical AI",
+      "zh": "伦理人工智能",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "responsible AI",
+      "zh": "负责任人工智能",
+      "category": "general",
+      "keep_en": true,
+      "case_sensitive": true
+    },
+    {
+      "en": "benchmark suite",
+      "zh": "基准套件",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "evaluation metric",
+      "zh": "评估指标",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "statistical significance",
+      "zh": "统计显著性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "confidence interval",
+      "zh": "置信区间",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "ablation",
+      "zh": "消融",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "case study",
+      "zh": "案例研究",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "limitation",
+      "zh": "局限性",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "future work",
+      "zh": "未来工作",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    },
+    {
+      "en": "threat to validity",
+      "zh": "有效性威胁",
+      "category": "general",
+      "keep_en": false,
+      "case_sensitive": false
+    }
+  ],
+  "rules": {
+    "punctuation": {
+      "chinese_fullwidth": "，。：；！？（）【】“”‘’、",
+      "keep_ascii_inside": [
+        "math",
+        "code",
+        "url",
+        "citation",
+        "file_path",
+        "identifier"
+      ],
+      "do_not_add_spaces": "中文标点前后不加空格；英文缩写与中文之间保留一个半角空格。"
+    },
+    "numbers_and_units": {
+      "preserve_digits": true,
+      "preserve_number_formats": [
+        "1,000",
+        "3.14",
+        "1e-3",
+        "10^6",
+        "90%",
+        "8.03x"
+      ],
+      "magnitude_examples": {
+        "thousand": "千",
+        "million": "百万",
+        "billion": "十亿",
+        "trillion": "万亿",
+        "percentage": "百分比"
+      },
+      "rule": "数字、量级、单位、百分比和倍数必须与源文一致；没有上下文时不要擅自换算单位。"
+    },
+    "latex_and_placeholders": {
+      "protect": [
+        "$...$",
+        "$$...$$",
+        "\\begin{...}...\\end{...}"
+      ],
+      "placeholder_format": "[[M#]]",
+      "rule": "公式、变量名、代码标识符、URL 和引用编号先保护再翻译；恢复后逐字核对。"
+    },
+    "acronyms": {
+      "first_occurrence": "中文（英文缩写）",
+      "subsequent": "英文缩写",
+      "keep_english_examples": [
+        "Transformer",
+        "BERT",
+        "GPT",
+        "LLaMA",
+        "Qwen",
+        "NLLB",
+        "CTranslate2",
+        "PyTorch",
+        "TensorFlow",
+        "CUDA",
+        "GPU",
+        "CPU",
+        "SQLite",
+        "DuckDB",
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    "named_entities": {
+      "keep_original": true,
+      "examples": [
+        "PyTorch",
+        "TensorFlow",
+        "Hugging Face",
+        "ModelScope",
+        "arXiv",
+        "ImageNet",
+        "GLUE",
+        "SQuAD",
+        "WMT",
+        "COCO"
+      ]
+    }
+  }
+}

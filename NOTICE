@@ -1,0 +1,43 @@
+Noetis CSAI EN-ZH
+Copyright 2026 HailToThee
+
+This repository contains source code and model weights with different licenses.
+
+Source code
+-----------
+Apache License 2.0. See LICENSE.
+
+Model weights
+-------------
+The model weights are a derivative of facebook/nllb-200-distilled-600M, which is
+licensed under CC-BY-NC-4.0, and were trained using outputs from
+Tencent Hunyuan-MT-7B, which is licensed under the Tencent Hunyuan Community
+License Agreement. The weights are therefore distributed for non-commercial
+research use only and are subject to both licenses.
+
+Tencent Hunyuan notice
+----------------------
+Tencent Hunyuan is licensed under the Tencent Hunyuan Community License
+Agreement, Copyright © 2025 Tencent. All Rights Reserved. The trademark rights
+of "Tencent Hunyuan" are owned by Tencent or its affiliate.
+
+The Tencent Hunyuan Community License Agreement restricts distribution and use
+to the Territory defined in that agreement. The Territory excludes the European
+Union, the United Kingdom, and South Korea. Do not download or use the model
+weights if you are located in those regions.
+
+The Tencent Hunyuan Community License Agreement also prohibits using Tencent
+Hunyuan outputs to improve any other AI model. This model was trained before
+public release; downstream users must not use it or its outputs to train or
+improve another model.
+
+NLLB notice
+-----------
+facebook/nllb-200-distilled-600M is licensed under CC-BY-NC-4.0. The model
+weights inherit the non-commercial restriction.
+
+No warranty
+-----------
+The model is provided "as is", without warranty of any kind. Translation output
+may contain errors, omissions, or fabricated numbers. Do not use it for medical,
+legal, financial, or other high-stakes decisions.
