@@ -106,13 +106,27 @@ class CsaTranslator:
         prepared = []
         for paragraph_index, paragraph in enumerate(paragraphs):
             protected, mapping = rules.protect(paragraph)
-            for sentence in self.seg.segment(protected):
-                sentence = " ".join(sentence.split()).strip()
+            flat = protected.replace("\r\n", "\n").replace("\n", " ")
+            cursor = 0
+            for raw_sentence in self.seg.segment(flat):
+                start = flat.find(raw_sentence, cursor)
+                if start < 0:
+                    start = cursor
+                newline_before = "\n" in protected[max(0, start - 4):start]
+                cursor = start + len(raw_sentence)
+                sentence = " ".join(raw_sentence.split()).strip()
                 if sentence:
-                    prepared.append({"pi": paragraph_index, "src": sentence, "mapping": mapping})
+                    prepared.append({
+                        "pi": paragraph_index,
+                        "src": sentence,
+                        "mapping": mapping,
+                        "nl": newline_before,
+                    })
         return prepared
 
-    def translate(self, text: str, beam: int | None = None) -> dict:
+    def translate(self, text: str, beam: int | None = None, preserve_lines: bool = False) -> dict:
+        if preserve_lines:
+            return self._translate_lines(text, beam)
         paragraphs = [p.strip() for p in text.replace("\r\n", "\n").split("\n\n") if p.strip()]
         prepared = self._prepare(paragraphs)
         if not prepared:
@@ -143,21 +157,63 @@ class CsaTranslator:
             translated, info = rules.restore(translated, item["mapping"])
             translated = " ".join(translated.split()).strip()
             warnings += not info["complete"]
-            by_paragraph.setdefault(item["pi"], []).append(translated)
-        records = [
-            {
+            by_paragraph.setdefault(item["pi"], []).append((translated, item["nl"]))
+        records = []
+        for index, paragraph in enumerate(paragraphs):
+            parts = by_paragraph.get(index, [])
+            translation = ""
+            for part_index, (part, newline_before) in enumerate(parts):
+                if part_index and newline_before:
+                    translation += "\n"
+                translation += part
+            records.append({
                 "paragraph_id": index,
                 "source": paragraph,
-                "translation": "".join(by_paragraph.get(index, [])),
-                "sentences": len(by_paragraph.get(index, [])),
-            }
-            for index, paragraph in enumerate(paragraphs)
-        ]
+                "translation": translation,
+                "sentences": len(parts),
+            })
         return {
             "translation": "\n\n".join(record["translation"] for record in records),
             "paragraphs": records,
             "sentences": len(prepared),
             "seconds": round(elapsed, 3),
+            "warnings": warnings,
+        }
+
+    def _translate_lines(self, text: str, beam: int | None = None) -> dict:
+        lines = text.replace("\r\n", "\n").split("\n")
+        merged = []
+        for line in lines:
+            if merged and merged[-1].endswith(("-", "\u2010", "\u2011")) and line[:1].islower():
+                merged[-1] = merged[-1][:-1] + line.lstrip()
+            else:
+                merged.append(line)
+        outputs = []
+        records = []
+        sentences = 0
+        seconds = 0.0
+        warnings = 0
+        for index, line in enumerate(merged):
+            if not line.strip():
+                outputs.append("")
+                continue
+            result = self.translate(line, beam=beam, preserve_lines=False)
+            translated = result["translation"].replace("\n", " ")
+            outputs.append(translated)
+            records.append({
+                "paragraph_id": index,
+                "source": line,
+                "translation": translated,
+                "sentences": result["sentences"],
+            })
+            sentences += result["sentences"]
+            seconds += result["seconds"]
+            warnings += result["warnings"]
+        return {
+            "translation": "\n".join(outputs).strip("\n"),
+            "paragraphs": records,
+            "sentences": sentences,
+            "seconds": round(seconds, 3),
             "warnings": warnings,
         }
 

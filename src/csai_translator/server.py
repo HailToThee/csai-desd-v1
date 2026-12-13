@@ -19,9 +19,9 @@ class Bridge:
         )
         self.lock = threading.Lock()
 
-    def translate(self, text: str) -> dict:
+    def translate(self, text: str, preserve_lines: bool = False) -> dict:
         with self.lock:
-            return self.translator.translate(text)
+            return self.translator.translate(text, preserve_lines=preserve_lines)
 
 
 def make_handler(bridge: Bridge):
@@ -62,7 +62,10 @@ def make_handler(bridge: Bridge):
                     return self._send(400, {"error": "empty text"})
                 if (source, target) != ("en", "zh"):
                     return self._send(400, {"error": "only en->zh is supported"})
-                result = bridge.translate(text)
+                preserve_lines = body.get("preserve_lines", True)
+                if isinstance(preserve_lines, str):
+                    preserve_lines = preserve_lines.strip().lower() not in ("0", "false", "off", "no")
+                result = bridge.translate(text, preserve_lines=bool(preserve_lines))
                 return self._send(
                     200,
                     {

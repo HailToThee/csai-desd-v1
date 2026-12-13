@@ -19,6 +19,7 @@ def main() -> None:
     parser.add_argument("--threads", type=int, default=8)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--max-decoding-length", type=int, default=256)
+    parser.add_argument("--preserve-lines", action="store_true", help="Translate each source line separately")
     args = parser.parse_args()
 
     raw = Path(args.input).read_text(encoding="utf-8")
@@ -31,7 +32,10 @@ def main() -> None:
         batch_size=args.batch_size,
         max_decoding_length=args.max_decoding_length,
     )
-    result = translator.translate("\n\n".join(paragraphs))
+    result = translator.translate(
+        raw if args.preserve_lines else "\n\n".join(paragraphs),
+        preserve_lines=args.preserve_lines,
+    )
     records = result["paragraphs"]
 
     output = Path(args.output)
