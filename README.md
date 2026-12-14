@@ -2,7 +2,7 @@
 
 面向计算机科学 / 人工智能论文的英译中模型。基于 NLLB-200-distilled-600M 做深 Encoder + 浅 Decoder 蒸馏，使用 CTranslate2 INT8 量化，纯 CPU 推理。
 
-- 模型权重：[HailToThee/Noetis-CSAI-EN-ZH](https://huggingface.co/HailToThee/Noetis-CSAI-EN-ZH)
+- 模型权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）；HuggingFace 镜像待上传
 - 代码与训练说明：[HailToThee/csai-desd-v1](https://github.com/HailToThee/csai-desd-v1)
 - 阅读器集成：[Noetis](https://github.com/HailToThee/Noetis)
 
@@ -42,31 +42,27 @@ python3 -m venv .venv
 
 ### 2. 下载权重
 
-首次运行会自动从 HuggingFace 下载。也可以提前下载：
+从[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)下载 `Noetis-CSAI-EN-ZH-v1.0.1.zip`（提取码 `q25n`），解压后得到：
 
-```bash
-.venv/bin/hf download HailToThee/Noetis-CSAI-EN-ZH \
-  model.bin config.json shared_vocabulary.json sentencepiece.bpe.model \
-  --local-dir models/soup_ct2_int8
+```text
+Noetis-CSAI-EN-ZH/
+├── model.bin
+├── shared_vocabulary.json
+├── config.json
+├── sentencepiece.bpe.model
+├── src/
+├── docs/
+└── ...
 ```
 
-国内网络可以使用镜像：
-
-```bash
-HF_ENDPOINT=https://hf-mirror.com .venv/bin/hf download \
-  HailToThee/Noetis-CSAI-EN-ZH \
-  model.bin config.json shared_vocabulary.json sentencepiece.bpe.model \
-  --local-dir models/soup_ct2_int8
-```
-
-也可以直接下载打包好的权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）。
+HuggingFace 镜像上传后会补充在这里。
 
 ### 3. Python
 
 ```python
 from csai_translator import CsaTranslator
 
-translator = CsaTranslator(beam=2, threads=8)
+translator = CsaTranslator(model_dir="Noetis-CSAI-EN-ZH", beam=2, threads=8)
 result = translator.translate("We propose a method for $x=1$.")
 
 print(result["translation"])
