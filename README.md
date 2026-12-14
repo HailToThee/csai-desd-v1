@@ -2,7 +2,7 @@
 
 面向计算机科学 / 人工智能论文的英译中模型。基于 NLLB-200-distilled-600M 做深 Encoder + 浅 Decoder 蒸馏，使用 CTranslate2 INT8 量化，纯 CPU 推理。
 
-- 模型权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）；HuggingFace 镜像待上传
+- 模型权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）
 - 代码与训练说明：[HailToThee/csai-desd-v1](https://github.com/HailToThee/csai-desd-v1)
 - 阅读器集成：[Noetis](https://github.com/HailToThee/Noetis)
 
@@ -54,8 +54,6 @@ Noetis-CSAI-EN-ZH/
 ├── docs/
 └── ...
 ```
-
-HuggingFace 镜像上传后会补充在这里。
 
 ### 3. Python
 
@@ -193,72 +191,7 @@ Noetis 发送的请求体是：
 
 ## 训练数据
 
-- 只使用 11 个 CS/AI 类别：`cs.AI`、`cs.LG`、`cs.CL`、`cs.CV`、`cs.RO`、`cs.SE`、`cs.CR`、`cs.DC`、`cs.DB`、`cs.IR`、`cs.NE`。
-- 只使用 `ar5iv` / `arxiv_html` / `latex` 干净文本，**PDF 句数为 0**。
-- 只保留 license 允许的 arXiv 论文。
-- 按 `paper_id` 划分 train / val / final，三组零重叠。
-
-| 项目 | 数量 |
-|---|---:|
-| 干净句级数据 | 170,873 |
-| 论文 | 2,363 |
-| train | 166,712 句 / 2,303 篇 |
-| val | 2,000 句 / 40 篇 |
-| final | 500 句 / 20 篇 |
-
-类别分布：
-
-| 类别 | 句数 |
-|---|---:|
-| cs.LG | 33,654 |
-| cs.CR | 25,975 |
-| cs.CL | 23,439 |
-| cs.CV | 23,282 |
-| cs.DC | 19,248 |
-| cs.DB | 18,961 |
-| cs.AI | 10,921 |
-| cs.SE | 4,921 |
-| cs.IR | 4,303 |
-| cs.RO | 3,543 |
-| cs.NE | 2,626 |
-
 详细数据构建流程见 [docs/DATA.md](docs/DATA.md)。
-
-## 教师蒸馏
-
-教师模型为 Tencent Hunyuan-MT-7B。每条源句生成 4 个候选，再用 chrF++ 共识 MBR、硬规则和长度归一化 log-prob 过滤：
-
-| 阶段 | 数量 |
-|---|---:|
-| 源句 | 170,873 |
-| Best-of-4 候选 | 683,492 |
-| 硬规则拒绝 | 10,174 |
-| 无有效候选 | 2,307 |
-| log-prob 尾部剔除（8%） | 13,484 |
-| 最终教师对 | 155,082 |
-| train | 151,289 |
-| val | 1,835 |
-| final | 460 |
-
-教师数据质量：
-
-| 指标 | 结果 |
-|---|---:|
-| 数字保留率 | 99.68% |
-| keep-en 实体保留率 | 100% |
-| 术语首选率 | 99.28% |
-| 局部重复率 | 0.00% |
-| 平均译文长度 | 63.4 字 |
-
-详细流程见 [docs/TRAINING.md](docs/TRAINING.md)。
-
-## 训练与发布
-
-- 词表从 NLLB 256k 裁剪到 40k，保留 EN/ZH、CS/AI 子词、数字、标点、LaTeX 和 `[[M#]]`。
-- 架构对比后选择 12+4；恢复训练 2 epoch。
-- 4A：151,289 条教师对，6 epoch，batch 8 × grad-accum 2，bf16，cosine LR，label smoothing 0.1。
-- 4B：从 4A best 出发，用 Top 20% 精品 + 难句 37,821 条退火 2 epoch，lr 6e-6。
-- 发布权重为 `0.5 × 4A + 0.5 × 4B` 的 Soup，再导出 CT2 INT8。
 
 ## 评测
 
