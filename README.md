@@ -59,7 +59,7 @@ HF_ENDPOINT=https://hf-mirror.com .venv/bin/hf download \
   --local-dir models/soup_ct2_int8
 ```
 
-也可以直接下载打包好的权重：[百度网盘](https://pan.baidu.com/s/1WUcFqudRE9CRBzUpq82zGg?pwd=ritw)（提取码 `ritw`）。
+也可以直接下载打包好的权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）。
 
 ### 3. Python
 
