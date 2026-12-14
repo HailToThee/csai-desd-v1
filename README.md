@@ -1,266 +1,96 @@
 # Noetis CSAI EN-ZH
 
-面向计算机科学 / 人工智能论文的英译中模型。基于 NLLB-200-distilled-600M 做深 Encoder + 浅 Decoder 蒸馏，使用 CTranslate2 INT8 量化，纯 CPU 推理。
+面向计算机科学 / 人工智能论文的**纯 CPU 离线英译中模型**。基于 `facebook/nllb-200-distilled-600M` 蒸馏为 12+4 深编码器 / 浅解码器架构（40k 词表，CTranslate2 INT8，约 253 MB），无需 GPU，普通笔记本 CPU 即可快速翻译整篇论文。
 
-- 模型权重：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）
-- 代码与训练说明：[HailToThee/csai-desd-v1](https://github.com/HailToThee/csai-desd-v1)
-- 阅读器集成：[Noetis](https://github.com/HailToThee/Noetis)
+- **模型权重**：[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)（提取码 `q25n`）
+- **阅读器集成**：[Noetis](https://github.com/HailToThee/Noetis)
+- **技术文档**：[数据构建](docs/DATA.md) · [蒸馏训练](docs/TRAINING.md) · [详细评测](docs/EVALUATION.md)
 
-## 模型概览
+## 特点
 
-| 项目 | 值 |
-|---|---|
-| 方向 | 英文 → 简体中文 |
-| 基础模型 | `facebook/nllb-200-distilled-600M` |
-| 学生结构 | 12 层 Encoder + 4 层 Decoder |
-| 词表 | 40,000 共享 SentencePiece |
-| 教师 | Tencent Hunyuan-MT-7B |
-| 训练数据 | 151,289 条教师对（CS/AI 论文句级） |
-| 发布权重 | 4A / 4B 等权 Soup，CT2 INT8 |
-| 权重大小 | 265,057,907 bytes（约 253 MiB） |
-| 运行时 | CTranslate2 4.9+，CPU，无需 GPU |
-| 默认解码 | `beam=2`，8 线程，batch 32，`max_decoding_length=256` |
+- **纯 CPU 轻量离线**：模型约 253 MB，仅依赖 CTranslate2，无需 PyTorch / Transformers / GPU。
+- **CS/AI 领域专精**：基于 15.1 万条纯净 CS/AI 论文句级数据（覆盖 11 个 arXiv CS 方向，零 PDF 噪声）与 600 条术语规范蒸馏。
+- **学术格式保护**：自动分句，保护 `$...$` / `$$...$$` 公式、URL/DOI、数字与作者-年份引用及数字区间（如 `1–24`、`59–82%`），规范中英混排标点。
+- **多种接入方式**：提供 Python API、命令行批处理与本地 HTTP 服务。
 
 ## 快速开始
 
 ### 1. 安装
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -U pip
-.venv/bin/pip install "csai-desd-translator[hf] @ git+https://github.com/HailToThee/csai-desd-v1.git"
-```
-
-也可以从源码安装：
-
-```bash
-git clone https://github.com/HailToThee/csai-desd-v1.git
-cd csai-desd-v1
-python3 -m venv .venv
-.venv/bin/pip install -e ".[hf]"
+pip install "git+https://github.com/HailToThee/csai-desd-v1.git"
 ```
 
 ### 2. 下载权重
 
-从[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)下载 `Noetis-CSAI-EN-ZH-v1.0.1.zip`（提取码 `q25n`），解压后得到：
+从[百度网盘](https://pan.baidu.com/s/1aTMJmDUp-oXp7YjzpPmQzg?pwd=q25n)下载 `Noetis-CSAI-EN-ZH-v1.0.1.zip`（提取码 `q25n`）并解压到 `Noetis-CSAI-EN-ZH/`。
 
-```text
-Noetis-CSAI-EN-ZH/
-├── model.bin
-├── shared_vocabulary.json
-├── config.json
-├── sentencepiece.bpe.model
-├── src/
-├── docs/
-└── ...
+可通过环境变量指定默认权重路径（CLI / HTTP 服务通用）：
+
+```bash
+export CSAI_MODEL_DIR=/path/to/Noetis-CSAI-EN-ZH
 ```
 
-### 3. Python
+### 3. 使用
+
+#### Python
 
 ```python
 from csai_translator import CsaTranslator
 
 translator = CsaTranslator(model_dir="Noetis-CSAI-EN-ZH", beam=2, threads=8)
-result = translator.translate("We propose a method for $x=1$.")
-
+result = translator.translate("We propose a method for $x=1$ running at 1–24 h.")
 print(result["translation"])
-print(result["sentences"], result["seconds"], result["warnings"])
 ```
 
-返回：
-
-```python
-{
-    "translation": "完整译文",
-    "paragraphs": [
-        {
-            "paragraph_id": 0,
-            "source": "...",
-            "translation": "...",
-            "sentences": 1,
-        }
-    ],
-    "sentences": 1,
-    "seconds": 0.12,
-    "warnings": 0,
-}
-```
-
-如果权重已经下载到本地：
-
-```python
-translator = CsaTranslator(
-    model_dir="models/soup_ct2_int8",
-    spm_path="models/soup_ct2_int8/sentencepiece.bpe.model",
-)
-```
-
-也可以用环境变量：
+#### 命令行
 
 ```bash
-export CSAI_MODEL_DIR=/path/to/soup_ct2_int8
-export CSAI_SPM=/path/to/sentencepiece.bpe.model
+csai-translate --input paper.txt --output paper.zh.jsonl --text-output paper.zh.txt --beam 2 --threads 8
 ```
 
-### 4. 命令行
+#### 本地 HTTP 服务 & 接入 Noetis
 
-```bash
-csai-translate \
-  --input paper.txt \
-  --output paper.zh.jsonl \
-  --text-output paper.zh.txt \
-  --beam 2 \
-  --threads 8
-```
-
-输出：
-
-```text
-paper.zh.jsonl
-paper.zh.txt
-paper.zh.summary.json
-```
-
-### 5. HTTP 服务
+启动服务：
 
 ```bash
 csai-serve --host 127.0.0.1 --port 8766 --beam 2 --threads 8
 ```
 
-接口：
+调用 `POST /translate`（仅支持 `en → zh`；传 `"preserve_lines": true` 可按行保留换行）：
 
-```http
-GET /health
+```bash
+curl -X POST http://127.0.0.1:8766/translate \
+  -H "Content-Type: application/json" \
+  -d '{"text": "The model runs at 1–24 h.", "source": "en", "target": "zh"}'
 ```
 
-```json
-{"ok": true}
-```
+在 [Noetis](https://github.com/HailToThee/Noetis) 中使用：进入「设置 → 模型 → 翻译」，划词翻译引擎选择 **本地 CS/AI 英中 (CPU)**，服务地址填 `http://127.0.0.1:8766` 即可。
 
-```http
-POST /translate
-Content-Type: application/json
-```
+## 模型与性能概览
 
-```json
-{
-  "text": "The model runs at 1–24 h.",
-  "source": "en",
-  "target": "zh"
-}
-```
+| 项目 | 说明 |
+|---|---|
+| 架构 / 体积 | NLLB-600M 裁剪蒸馏（12 Enc + 4 Dec，40k 词表），CT2 INT8（~253 MB） |
+| 教师与数据 | Tencent Hunyuan-MT-7B Best-of-4 MBR 蒸馏；151,289 条纯净 CS/AI 单句 |
+| 句级质量（final 460 句，beam=2） | chrF++ **52.91** · 数字保留 **96.51%** · 实体保留 **98.0%** · 局部重复 **0.22%** |
+| 10 页论文速度（222 句） | i5-13420H：`37.9s`（beam=2）/ `26.2s`（beam=1）；服务器 CPU 8 线程：`7.9s` |
 
-```json
-{
-  "translation": "该模型运行于 1-24 小时。",
-  "sentences": 1,
-  "seconds": 0.287,
-  "warnings": 0
-}
-```
-
-只支持 `en → zh`；其他方向返回 `400`。
-
-默认按段落翻译，段落之间保留空行；段内换行会合并成空格。传 `"preserve_lines": true` 可按行翻译并保留每个换行。
-
-## 在 Noetis 中使用
-
-1. 启动本地服务：
-
-   ```bash
-   csai-serve --host 127.0.0.1 --port 8766
-   ```
-
-2. 打开 Noetis，进入「设置 → 模型 → 翻译」。
-3. 在「划词翻译引擎」中选择 **本地 CS/AI 英中 (CPU)**。
-4. 服务地址填：
-
-   ```text
-   http://127.0.0.1:8766
-   ```
-
-5. 选中英文段落，点「翻译」。
-
-Noetis 发送的请求体是：
-
-```json
-{"text": "...", "source": "en", "target": "zh"}
-```
-
-读取响应中的 `translation` 字段。
-
-## 训练数据
-
-详细数据构建流程见 [docs/DATA.md](docs/DATA.md)。
-
-## 评测
-
-句级评测使用 chrF++、BLEU、数字保留率、keep-en 实体保留率和局部重复率。
-
-### val 1,835 句
-
-| 模型 | chrF++ | 数字 | 实体 | 重复 |
-|---|---:|---:|---:|---:|
-| 4A | 51.54 | 91.61% | 95.45% | 0.87% |
-| 4B | 51.62 | 91.33% | 90.91% | 0.82% |
-| **Soup** | **51.91** | **91.89%** | **93.18%** | **0.49%** |
-
-### final 460 句
-
-| 模型 | chrF++ | BLEU | 数字 | 实体 | 重复 |
-|---|---:|---:|---:|---:|---:|
-| 4A | 52.57 | 58.42 | 95.35% | 98.0% | 0.43% |
-| 4B | **53.22** | **59.18** | **96.51%** | **98.0%** | **0.22%** |
-| **Soup** | 52.91 | — | 96.51% | 98.0% | 0.22% |
-
-### 生产链路 regression CS 200
-
-分句 → 翻译 → 拼回，841 句，beam2：
-
-| 模型 | chrF++ | BLEU | 数字 | 实体 | 重复 | 总耗时 |
-|---|---:|---:|---:|---:|---:|---:|
-| 4A | **39.12** | **53.44** | 87.52% | 87.5% | 0.5% | 20.16s |
-| 4B | 39.06 | 53.27 | 87.83% | 87.5% | 0.0% | 24.71s |
-| **Soup** | 39.04 | 53.25 | 87.67% | 81.25% | **0.0%** | 23.21s |
-
-### 10 页论文端到端
-
-`2608.06241`，29,688 字符，58 段，222 句：
-
-| 指标 | 结果 |
-|---|---:|
-| 总耗时 | 37.88s |
-| 单句 | 170.64ms |
-| 单段 | 653.12ms |
-| 占位符 warning | 0 |
-
-详细评测与错例见 [docs/EVALUATION.md](docs/EVALUATION.md)。
+完整的类别分布、过滤漏斗与多测试集对比请查阅 [docs/DATA.md](docs/DATA.md)、[docs/TRAINING.md](docs/TRAINING.md) 和 [docs/EVALUATION.md](docs/EVALUATION.md)。
 
 ## 限制
 
-- 只支持英译中。
-- 面向句级 CS/AI 论文文本；长 chunk、非 11 类 CS 文本、数字密集表格可能退化。
-- `max_decoding_length=256`，超长句可能截断；生产链路会先分句。
-- 术语表 `glossary_csai.json` 已随仓库提供，但当前推理链路未强制加载。
-- 纯 CPU 推理，速度取决于线程数和 CPU；beam2 比 beam1 慢约 30–40%。
-- 训练数据只覆盖 11 个 CS/AI 类别，其他领域效果未系统评测。
+- 仅支持 **英文 → 简体中文**，面向 CS/AI 论文正文（11 个 arXiv CS 类别）；非 CS 学科或密集数值表格可能退化。
+- 单句解码上限 256 tokens，长段输入会自动分句处理。
+- 随仓附带的 `glossary_csai.json` 用于蒸馏阶段，推理时未强制词表替换。
 
 ## 许可证
 
-本仓库代码使用 **Apache-2.0**。
-
-模型权重使用 **CC-BY-NC-4.0**，因为基础模型 `facebook/nllb-200-distilled-600M` 使用该许可证。权重同时受 **Tencent Hunyuan Community License Agreement** 约束，因为训练数据包含 Tencent Hunyuan-MT-7B 的输出。使用或分发权重前请阅读：
-
-- [LICENSE](LICENSE)
-- [LICENSE-TENCENT-HUNYUAN.txt](LICENSE-TENCENT-HUNYUAN.txt)
-- [NOTICE](NOTICE)
-
-重要限制：
-
-- 仅限非商业研究使用。
-- Tencent 许可证的 Territory 不包含欧盟、英国和韩国；这些地区的用户不得下载或使用权重。
-- 不得使用本模型或教师输出改进其他 AI 模型（Tencent 许可证第 5(b) 条）。
-- 如需商业使用，需要同时获得 NLLB 和 Tencent 的授权。
+- **代码**：[Apache-2.0](LICENSE)
+- **模型权重**：采用 **CC-BY-NC-4.0**（源自 `facebook/nllb-200-distilled-600M`），并受 **Tencent Hunyuan Community License Agreement** 约束（训练数据包含 Hunyuan-MT-7B 输出）。使用或分发前请阅读 [LICENSE-TENCENT-HUNYUAN.txt](LICENSE-TENCENT-HUNYUAN.txt) 与 [NOTICE](NOTICE)：
+  - 仅限非商业研究使用；如需商用须另行获得 NLLB 与 Tencent 授权。
+  - 不得用于训练或改进其他 AI 模型（Tencent 许可证第 5(b) 条）。
+  - 欧盟、英国及韩国地区用户不得下载或使用模型权重。
 
 ## 引用
 
@@ -269,13 +99,6 @@ Noetis 发送的请求体是：
   title  = {Noetis CSAI EN-ZH: A CPU-only CS/AI English-Chinese Translation Model},
   author = {HailToThee},
   year   = {2026},
-  url    = {https://huggingface.co/HailToThee/Noetis-CSAI-EN-ZH}
+  url    = {https://github.com/HailToThee/csai-desd-v1}
 }
 ```
-
-## 相关项目
-
-- [Noetis](https://github.com/HailToThee/Noetis)：本地优先的 AI 研究阅读器。
-- [CTranslate2](https://github.com/OpenNMT/CTranslate2)：CPU 推理运行时。
-- [NLLB-200](https://huggingface.co/facebook/nllb-200-distilled-600M)：基础模型。
-- [Hunyuan-MT-7B](https://huggingface.co/tencent/Hunyuan-MT-7B)：教师模型。
