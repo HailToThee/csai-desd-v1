@@ -167,7 +167,7 @@ Content-Type: application/json
 
 只支持 `en → zh`；其他方向返回 `400`。
 
-默认 `preserve_lines=true`：按行翻译并保留换行，适合对照 PDF 原文。传 `"preserve_lines": false` 则按段落翻译，句子更连贯。
+默认按段落翻译，段落之间保留空行；段内换行会合并成空格。传 `"preserve_lines": true` 可按行翻译并保留每个换行。
 
 ## 在 Noetis 中使用
 

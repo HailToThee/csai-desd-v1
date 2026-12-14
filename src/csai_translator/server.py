@@ -62,7 +62,7 @@ def make_handler(bridge: Bridge):
                     return self._send(400, {"error": "empty text"})
                 if (source, target) != ("en", "zh"):
                     return self._send(400, {"error": "only en->zh is supported"})
-                preserve_lines = body.get("preserve_lines", True)
+                preserve_lines = body.get("preserve_lines", False)
                 if isinstance(preserve_lines, str):
                     preserve_lines = preserve_lines.strip().lower() not in ("0", "false", "off", "no")
                 result = bridge.translate(text, preserve_lines=bool(preserve_lines))
